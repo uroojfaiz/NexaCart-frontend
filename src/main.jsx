@@ -2,7 +2,7 @@ import React,{useEffect,useMemo,useState} from 'react';
 import{createRoot}from'react-dom/client';
 import{ShoppingBag,Search,Plus,Minus,Trash2,MessageCircle,Send,X,Truck,ShieldCheck,Headphones,Sparkles,ArrowRight,CheckCircle2,Menu}from'lucide-react';
 import'./style.css';
-const API='http://127.0.0.1:8000';
+const API='https://nexacart-backend.vercel.app/';
 const sample=[
 {id:'P001',name:'Everyday Backpack',category:'Accessories',price:2499,stock:12,description:'A lightweight everyday backpack with a laptop sleeve.'},
 {id:'P002',name:'Classic Analog Watch',category:'Accessories',price:3299,stock:7,description:'A simple analog watch for daily wear.'},

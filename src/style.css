@@ -1,0 +1,1024 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+/* ==============================
+   GLOBAL
+============================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    background: #fbfaf7;
+    color: #172638;
+    font-family: 'DM Sans', sans-serif;
+}
+
+#root {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+/* ==============================
+   TOP BAR
+============================== */
+
+.top {
+    text-align: center;
+    background: #142437;
+    color: #dce3e9;
+    padding: 9px;
+    font-size: 10px;
+    letter-spacing: .13em;
+}
+
+/* ==============================
+   HEADER
+============================== */
+
+header {
+    height: 74px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 4;
+    border-bottom: 1px solid #eee;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #172638;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.logo > span:first-child {
+    background: #172638;
+    color: white;
+    border-radius: 9px;
+    padding: 8px;
+    display: flex;
+}
+
+.logo svg {
+    width: 18px;
+}
+
+.gold {
+    color: #a17e55;
+    font-weight: 400;
+}
+
+nav {
+    display: flex;
+    gap: 34px;
+}
+
+nav a,
+.bag {
+    font-size: 12px;
+    color: #596674;
+    text-decoration: none;
+}
+
+.bag {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bag b {
+    background: #eee8df;
+    border-radius: 50%;
+    padding: 5px 8px;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+    padding: 70px 9%;
+    background: #f1efe9;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7%;
+    align-items: center;
+}
+
+.eyebrow {
+    color: #a17e55;
+    letter-spacing: .18em;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(50px, 6vw, 76px);
+    line-height: 1.02;
+    letter-spacing: -.05em;
+    margin: 20px 0;
+}
+
+.hero h1 i,
+h2 i {
+    font-family: 'Playfair Display', serif;
+    color: #a17e55;
+    font-weight: 500;
+}
+
+.hero p {
+    max-width: 420px;
+    color: #74808c;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 26px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #172638;
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    padding: 15px 20px;
+    text-decoration: none;
+    font: 600 11px 'DM Sans';
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #a17e55;
+}
+
+.note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #7e8992;
+    font-size: 10px;
+    margin-top: 22px;
+}
+
+.heroimg {
+    height: 330px;
+    background: linear-gradient(135deg, #c9b9a4, #e6dfd3 55%, #b9a68f);
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.heroimg:before {
+    content: "";
+    width: 52%;
+    height: 75%;
+    background: linear-gradient(135deg, #f5f0e7, #b7a58e);
+    border-radius: 42% 42% 15% 15%;
+    box-shadow: 15px 22px 40px #54432b30;
+}
+
+.hero-label {
+    position: absolute;
+    text-align: center;
+    font: 600 20px 'Playfair Display';
+    letter-spacing: .18em;
+    color: #77634d;
+}
+
+.hero-label small {
+    font: 9px 'DM Sans';
+    letter-spacing: .2em;
+}
+
+.float {
+    position: absolute;
+    bottom: 20px;
+    left: -25px;
+    background: white;
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: #a17e55;
+    box-shadow: 0 10px 25px #3332;
+}
+
+.float b,
+.float small {
+    display: block;
+}
+
+.float b {
+    font-size: 11px;
+    color: #172638;
+}
+
+.float small {
+    font-size: 9px;
+    color: #89929a;
+    margin-top: 4px;
+}
+
+/* ==============================
+   BENEFITS
+============================== */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 24px 10%;
+    background: white;
+}
+
+.benefits > div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    border-right: 1px solid #eee;
+}
+
+.benefits > div:last-child {
+    border: 0;
+}
+
+.benefits svg {
+    color: #a17e55;
+}
+
+.benefits b,
+.benefits small {
+    display: block;
+}
+
+.benefits b {
+    font-size: 11px;
+}
+
+.benefits small {
+    font-size: 9px;
+    color: #8c959d;
+    margin-top: 4px;
+}
+
+/* ==============================
+   SHOP SECTION
+============================== */
+
+.shop {
+    padding: 80px 8%;
+}
+
+.sectionhead {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.sectionhead h2,
+.cartsection h2,
+.support h2 {
+    font-size: 35px;
+    letter-spacing: -.04em;
+    margin: 12px 0 0;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    border-bottom: 1px solid #ccc;
+    padding: 10px;
+    width: 230px;
+    color: #89929a;
+}
+
+.search svg {
+    width: 17px;
+}
+
+.search input {
+    border: 0;
+    outline: 0;
+    background: none;
+    font: 11px 'DM Sans';
+    width: 100%;
+}
+
+.filters {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 32px 0 22px;
+}
+
+.filters > div {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    border: 1px solid #e2dfd8;
+    background: none;
+    border-radius: 30px;
+    padding: 9px 14px;
+    font: 10px 'DM Sans';
+    color: #687481;
+    cursor: pointer;
+}
+
+.filters button.selected,
+.filters button:hover {
+    background: #172638;
+    color: white;
+}
+
+.filters > small {
+    font-size: 10px;
+    color: #9299a0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 34px 22px;
+}
+
+.photo {
+    height: 235px;
+    background: #eeece6;
+    position: relative;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .3s;
+}
+
+.product:hover img {
+    transform: scale(1.04);
+}
+
+.photo > small {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: white;
+    padding: 7px;
+    font-size: 8px;
+    letter-spacing: .1em;
+    color: #647c6c;
+}
+
+.photo > button {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    border: 0;
+    border-radius: 50%;
+    background: white;
+    width: 36px;
+    height: 36px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.photo > button:disabled {
+    opacity: .4;
+}
+
+.meta {
+    display: block;
+    color: #a17e55;
+    font-size: 9px;
+    margin-top: 15px;
+}
+
+.product h3 {
+    font-size: 14px;
+    margin: 8px 0 5px;
+}
+
+.product p {
+    font-size: 10px;
+    color: #89919a;
+    line-height: 1.6;
+    min-height: 30px;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 13px;
+}
+
+.price b {
+    font-size: 13px;
+}
+
+.price button {
+    border: 0;
+    background: none;
+    color: #a17e55;
+    font: 600 10px 'DM Sans';
+    cursor: pointer;
+}
+
+.price button:disabled {
+    color: #aaa;
+}
+
+.empty {
+    text-align: center;
+    padding: 35px;
+    color: #87919a;
+}
+
+/* ==============================
+   CART SECTION
+============================== */
+
+.cartsection {
+    background: #f1efe9;
+    padding: 62px 8%;
+}
+
+.cartsection h2 span {
+    font-size: 17px;
+    color: #999;
+}
+
+.emptycart {
+    background: white;
+    padding: 38px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+    color: #a17e55;
+}
+
+.emptycart b {
+    color: #172638;
+}
+
+.emptycart p {
+    font-size: 11px;
+    color: #9299a0;
+    margin: 0;
+}
+
+.emptycart a {
+    font-size: 11px;
+    color: #a17e55;
+}
+
+.cartgrid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.cartgrid > div,
+.cartgrid aside {
+    background: white;
+    padding: 20px;
+}
+
+.cartitem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cartitem b,
+.cartitem small {
+    display: block;
+}
+
+.cartitem b {
+    font-size: 12px;
+}
+
+.cartitem small {
+    font-size: 10px;
+    color: #9299a0;
+    margin-top: 5px;
+}
+
+.qty {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 11px;
+}
+
+.qty button {
+    border: 0;
+    background: #f1efe9;
+    width: 27px;
+    height: 27px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.qty svg {
+    width: 13px;
+}
+
+.cartgrid aside > div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.cartgrid aside p {
+    font-size: 10px;
+    color: #9299a0;
+    margin: 15px 0;
+}
+
+.cartgrid aside .btn {
+    width: 100%;
+    justify-content: center;
+}
+
+/* ==============================
+   SUPPORT SECTION
+============================== */
+
+.support {
+    margin: 70px 8%;
+    padding: 40px 5%;
+    background: #172638;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.support .eyebrow {
+    color: #c7a47d;
+}
+
+.support h2 {
+    font-size: 30px;
+}
+
+.support h2 i {
+    color: #d3b18a;
+}
+
+.support p {
+    font-size: 11px;
+    color: #b8c2cb;
+}
+
+.white {
+    background: white;
+    color: #172638;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    padding: 27px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    border-top: 1px solid #eee;
+}
+
+footer small {
+    font-size: 9px;
+    color: #9299a0;
+}
+
+/* ==============================
+   CHATBOT LAUNCHER
+============================== */
+
+.launcher {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 8;
+    border: 0;
+    border-radius: 30px;
+    background: #172638;
+    color: white;
+    padding: 13px 17px;
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    font: 600 11px 'DM Sans';
+    cursor: pointer;
+    box-shadow: 0 6px 20px #17263844;
+}
+
+.launcher svg {
+    width: 18px;
+}
+
+.launcher i {
+    width: 7px;
+    height: 7px;
+    background: #69b28b;
+    border-radius: 50%;
+}
+
+/* ==============================
+   CHATBOT WINDOW
+============================== */
+
+.chat {
+    position: fixed;
+    right: 22px;
+    bottom: 80px;
+    z-index: 9;
+    width: min(365px, calc(100vw - 30px));
+    height: 500px;
+    background: white;
+    border: 1px solid #e9e5dd;
+    box-shadow: 0 15px 50px #17263833;
+    display: flex;
+    flex-direction: column;
+    border-radius: 9px;
+    overflow: hidden;
+    min-width: 0;
+}
+
+/* Chat header */
+
+.chathead {
+    background: #172638;
+    color: white;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    background: #35495e;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: #d3b18a;
+}
+
+.chathead b {
+    font-size: 11px;
+}
+
+.chathead small {
+    display: block;
+    font-size: 9px;
+    color: #b8c2cb;
+    margin-top: 4px;
+}
+
+.chathead > button {
+    margin-left: auto;
+    background: none;
+    border: 0;
+    color: white;
+    cursor: pointer;
+}
+
+/* Chat intro */
+
+.chatintro {
+    padding: 11px 14px;
+    background: #f7f6f2;
+    color: #808a94;
+    font-size: 10px;
+    flex-shrink: 0;
+}
+
+/* Chat messages */
+
+.msgs {
+    flex: 1;
+    min-height: 0;
+    min-width: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.msg {
+    max-width: 88%;
+    min-width: 0;
+    padding: 10px 12px;
+    border-radius: 9px;
+    font-size: 10px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.msg.assistant {
+    align-self: flex-start;
+    background: #f1efe9;
+    color: #364555;
+}
+
+.msg.user {
+    align-self: flex-end;
+    background: #172638;
+    color: white;
+}
+
+/* ==============================
+   CHAT QUICK SUGGESTIONS
+   Horizontal scrollbar FIXED
+============================== */
+
+.quick {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 10px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    flex-shrink: 0;
+}
+
+.quick button {
+    white-space: normal;
+    flex: 0 1 auto;
+    max-width: 100%;
+    min-width: 0;
+    border: 1px solid #e6e1d8;
+    border-radius: 20px;
+    background: white;
+    padding: 7px 9px;
+    font-size: 8px;
+    line-height: 1.4;
+    color: #66727e;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.quick button:hover {
+    background: #f1efe9;
+    border-color: #c9b9a4;
+}
+
+/* ==============================
+   CHAT INPUT
+============================== */
+
+.chat form {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    border-top: 1px solid #eee;
+    flex-shrink: 0;
+    min-width: 0;
+    width: 100%;
+}
+
+.chat form input {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    border: 0;
+    outline: 0;
+    font: 10px 'DM Sans';
+}
+
+.chat form button {
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border: 0;
+    background: #172638;
+    color: white;
+    border-radius: 6px;
+    display: grid;
+    place-items: center;
+}
+
+.chat form svg {
+    width: 16px;
+}
+
+/* Chat footer */
+
+.chatfoot {
+    text-align: center;
+    color: #9aa1a8;
+    font-size: 8px;
+    padding: 0 0 9px;
+    flex-shrink: 0;
+}
+
+/* ==============================
+   TOAST
+============================== */
+
+.toast {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 12;
+    background: #172638;
+    color: white;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 10px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+/* ==============================
+   TABLET AND MOBILE
+============================== */
+
+@media (max-width: 700px) {
+
+    header {
+        padding: 0 4%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 45px 6%;
+        grid-template-columns: 1fr;
+    }
+
+    .heroimg {
+        height: 245px;
+        margin-top: 20px;
+    }
+
+    .benefits {
+        padding: 20px 3%;
+    }
+
+    .benefits > div {
+        justify-content: flex-start;
+        gap: 6px;
+    }
+
+    .benefits b {
+        font-size: 9px;
+    }
+
+    .benefits small {
+        font-size: 8px;
+    }
+
+    .shop {
+        padding: 55px 5%;
+    }
+
+    .sectionhead {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .search {
+        width: 100%;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 22px 12px;
+    }
+
+    .photo {
+        height: 180px;
+    }
+
+    .cartsection {
+        padding: 45px 5%;
+    }
+
+    .cartgrid {
+        grid-template-columns: 1fr;
+    }
+
+    .support {
+        margin: 40px 5%;
+        align-items: flex-start;
+        gap: 20px;
+        flex-direction: column;
+    }
+
+    footer {
+        padding: 22px 5%;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    footer small:last-child {
+        display: none;
+    }
+
+}
+
+/* ==============================
+   SMALL MOBILE
+============================== */
+
+@media (max-width: 440px) {
+
+    nav {
+        display: none;
+    }
+
+    .logo {
+        font-size: 13px;
+    }
+
+    .benefits svg {
+        width: 16px;
+    }
+
+    .benefits > div {
+        gap: 4px;
+    }
+
+    .benefits b {
+        font-size: 8px;
+    }
+
+    .benefits small {
+        font-size: 7px;
+    }
+
+    .photo {
+        height: 155px;
+    }
+
+    .product h3 {
+        font-size: 12px;
+    }
+
+    .chat {
+        right: 15px;
+        width: calc(100vw - 30px);
+    }
+
+}
